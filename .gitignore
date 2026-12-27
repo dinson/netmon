@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Logs
 logs
 *.log
@@ -155,3 +156,10 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+=======
+/netmon
+/data/
+frontend/node_modules/
+*.exe
+/dist/
+>>>>>>> 49b952a (mac and win build)

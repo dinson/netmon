@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --color-surface: #191919;
+  --color-panel: #1f1f22;
+  --color-line: #303034;
+}
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+body { background: #141416; color: #e4e4e7; font-size: 13px; margin: 0; }
+* { scrollbar-width: thin; scrollbar-color: #3f3f46 transparent; }
+button, select, input, textarea { font: inherit; }
+:focus-visible { outline: 2px solid #60a5fa; outline-offset: 1px; }
+
+.tk-key { color: #7cc4ff; } .tk-str { color: #a5d6a7; } .tk-num { color: #f5b267; } .tk-kw { color: #d49cf5; }
+.tk-punc { color: #8b8b93; } .tk-com { color: #6b7280; font-style: italic; } .tk-tag { color: #ff8a8a; } .tk-attr { color: #f5b267; }
+
+/* react-json-view-lite theming */
+.jv-container { background: transparent !important; font-family: var(--font-mono); font-size: 12px; }
